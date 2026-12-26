@@ -12,6 +12,9 @@
 .masthead a:hover { background: transparent; color: var(--accent, var(--fg)); }
 .masthead .prompt { color: var(--accent, currentColor); margin-right: 0.15em; }
 
+/* Quotes and notes in the body text color (the theme dims them). */
+blockquote { color: var(--fg); }
+
 /* Footer trigger for the easter egg (static/destroy.js). */
 .egg-trigger {
   font: inherit;

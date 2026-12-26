@@ -28,6 +28,8 @@ Scans are fast, and sizes match what `du` reports. DirectStat never connects to 
 
 You'll need **macOS 15 Sequoia or newer**, on Apple Silicon or Intel.
 
+> **Update:** since [0.4.0](@/posts/directstat-0-4-0/index.md), DirectStat is signed and notarized, so you can skip the Open Anyway step.
+
 1. Download the latest `.dmg` (0.2.0 at the time of writing) from the [Releases page](https://github.com/Scannou/directstat-mac/releases), open it and drag DirectStat into Applications.
 2. Open DirectStat. The app isn't notarized, so macOS blocks the first launch: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 3. To scan every folder, turn on DirectStat in **System Settings → Privacy & Security → Full Disk Access**.
