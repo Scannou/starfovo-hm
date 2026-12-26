@@ -2,8 +2,9 @@
 {#- Copy of zola-quiet's base.html (theme commit 54c7f29). Changes: only
     the terminal (TUI) skin, loaded directly, with no skin toggle; the
     sidebar always renders (no ASCII box); a masthead with the site title
-    sits above the content (site.css); SoundCloud and Last.fm icons in the
-    footer; the GoatCounter script loads from gc.zgo.at (hosted GoatCounter);
+    and a Ko-fi link sits above the content (site.css); SoundCloud and
+    Last.fm icons in the footer; the GoatCounter script loads from
+    gc.zgo.at (hosted GoatCounter);
     a lightbox for post images (site.css); and an easter egg loader plus its
     footer trigger (static/destroy.js). -#}
 <html lang="{{ config.default_language }}" data-skin="tui">
@@ -66,6 +67,10 @@
 <div class="content">
 <header class="masthead">
 <a href="{{ get_url(path='') }}"><span class="prompt" aria-hidden="true">❯</span> {{ config.title }}</a>
+{% if config.extra.kofi %}<a class="kofi-link" href="https://ko-fi.com/{{ config.extra.kofi }}" rel="noopener me" aria-label="Support me on Ko-fi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h15v10a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path d="M17 8h1.5a3.5 3.5 0 0 1 0 7H17"/><path d="M9.5 14.5 6.7 11.7a1.7 1.7 0 0 1 2.8-1.9 1.7 1.7 0 0 1 2.8 1.9z" fill="currentColor" stroke-width="1"/></svg>
+<span>Ko-fi</span>
+</a>{% endif %}
 </header>
 <main>
 {% block content %}{% endblock %}

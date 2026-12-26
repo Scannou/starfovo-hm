@@ -60,6 +60,8 @@ override:
   light/dark toggle stays)
 - always renders the sidebar, without the ASCII signature box
 - adds the `❯ starfovo` title above the content, styled in `static/site.css`
+- adds a Ko-fi button at the other end of the title row (`kofi` in
+  `config.toml`'s `[extra]`)
 - adds SoundCloud and Last.fm icons to the footer icons
 - adds a lightbox: clicking an image in a post opens it at its real size,
   shrunk only to fit the window (styles in `static/site.css`)

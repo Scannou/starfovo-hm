@@ -12,6 +12,31 @@
 .masthead a:hover { background: transparent; color: var(--accent, var(--fg)); }
 .masthead .prompt { color: var(--accent, currentColor); margin-right: 0.15em; }
 
+/* Ko-fi button at the right end of the masthead, its text on the same
+   baseline as the title. The width limit keeps it in line with main's
+   right edge. */
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  max-width: 110ch;
+}
+.masthead .kofi-link {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.8ch;
+  padding: 0.2em 1ch;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.masthead .kofi-link:hover { border-color: var(--accent); }
+.kofi-link svg { width: 18px; height: 18px; display: block; }
+.kofi-link span { align-self: baseline; }
+
 /* Quotes and notes in the body text color (the theme dims them). */
 blockquote { color: var(--fg); }
 
