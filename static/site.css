@@ -40,6 +40,10 @@
 /* Quotes and notes in the body text color (the theme dims them). */
 blockquote { color: var(--fg); }
 
+/* Numbered lists: room for the numbers, which the theme lets stick out to
+   the left of the text. They line up with the bullets of other lists. */
+article ol { padding-left: 4ch; }
+
 /* Footer trigger for the easter egg (static/destroy.js). */
 .egg-trigger {
   font: inherit;
@@ -53,9 +57,10 @@ blockquote { color: var(--fg); }
 .egg-trigger:hover, .egg-trigger:focus-visible { opacity: 1; }
 
 /* A row of screenshots in a post (<div class="shots">), shrunk to fit
-   side by side at any width. */
+   side by side at any width. A <div> in it stacks its screenshots. */
 .shots { display: flex; align-items: flex-start; gap: 0.75rem; margin: 1em 0; }
 .shots img { flex: 0 1 auto; min-width: 0; }
+.shots > div { flex: 0 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
 
 /* Lightbox for post images (script in templates/base.html). The image
    shows at its real size, shrunk only to fit the window. */
@@ -82,3 +87,8 @@ html.lightbox-open { overflow: hidden; }
 main { max-width: 110ch; }
 @media (min-width: 1400px) { body { font-size: 15px; } }
 @media (min-width: 1800px) { body { font-size: 16px; } }
+
+/* A YouTube video in a post (<div class="video-embed"><iframe …>), full
+   width at 16:9. */
+.video-embed { aspect-ratio: 16 / 9; margin: 1em 0; }
+.video-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
